@@ -1,0 +1,28 @@
+{
+  "name": "rachetta",
+  "version": "0.0.1",
+  "description": "Fail CI when line coverage drops below a committed baseline.",
+  "type": "module",
+  "bin": {
+    "rachetta": "bin/rachetta.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "keywords": [
+    "coverage",
+    "ratchet",
+    "ci",
+    "baseline"
+  ]
+}
