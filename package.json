@@ -1,6 +1,6 @@
 {
   "name": "rachetta",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Fail CI when line coverage drops below a committed baseline.",
   "type": "module",
   "bin": {

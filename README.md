@@ -1,8 +1,8 @@
 # rachetta
 
-Версия 0.0.1 держит одну метрику: покрытие строк не должно падать ниже базы в `rachetta.json`.
+`0.0.2` tracks one metric: line coverage must not fall below the baseline in `rachetta.json`.
 
-Jest и Vitest пишут нужный отчёт, если включён `json-summary`. Файл по умолчанию — `coverage/coverage-summary.json`, поле `total.lines.pct`.
+Jest and Vitest write the report this command reads when the `json-summary` reporter is enabled. The default file is `coverage/coverage-summary.json`, field `total.lines.pct`.
 
 ```bash
 npx rachetta init
@@ -10,9 +10,9 @@ npx rachetta check
 npx rachetta update
 ```
 
-`check` ничего не записывает. Код выхода `1`, если покрытие ниже базы, `0`, если оно такое же или выше. `update` поднимает базу до нового значения и отказывается её опускать. Повторный `init` не перезаписывает уже существующий файл.
+`check` never writes the baseline. It exits `1` when coverage is below the baseline and `0` when coverage holds or rises. `update` raises the baseline to the new value and refuses to lower it. A second `init` will not overwrite an existing baseline.
 
-Свои пути:
+Custom paths:
 
 ```bash
 rachetta check --summary coverage/coverage-summary.json --baseline rachetta.json

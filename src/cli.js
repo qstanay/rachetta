@@ -11,7 +11,7 @@ import {
   writeBaseline,
 } from './rachetta.js'
 
-const HELP = `rachetta 0.0.1
+const HELP = `rachetta 0.0.2
 Hold a line-coverage baseline and fail when it drops.
 
 Usage
